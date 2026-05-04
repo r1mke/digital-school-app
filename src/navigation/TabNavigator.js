@@ -8,11 +8,11 @@ const Tab = createBottomTabNavigator();
 export const TabNavigator = () => {
     return (
         <Tab.Navigator
-        tabBarOptions={{
-            activeTintColor: "blue",
-            inactiveTintColor: "gray",
+        screenOptions={{
+            headerShown: false,
+            tabBarActiveTintColor: "blue",
+            tabBarInactiveTintColor: "gray",
         }}
-        screenOptions={{headerShown: false}}
         >
             <Tab.Screen
             name = "Information"
