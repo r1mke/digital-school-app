@@ -1,12 +1,66 @@
 import React from "react";
-import { View, Text } from "react-native";
+import { View, Text, StyleSheet, Image } from "react-native";
+import Swiper from 'react-native-swiper'
 
-const AboutScreen = ()=> {
-    return (
-        <View>
-            <Text>About Screen</Text>
+export  const AboutScreen = () => {
+  return(
+    <View style={styles.container}>
+        <View style={styles.sliderContainer}>
+            <Swiper
+            showsButtons={true}
+            showsPagination={true}
+            loop={true}
+            autoplay={true}
+            autoplayTimeout={3}
+            dotColor="red"
+            activeDotColor="green"
+            >
+                <View style={styles.item}>
+                    <Image
+                    source={require('../../assets/images/slika-1.jpg')}
+                    style={styles.image}   
+                    />
+                </View>
+                <View style={styles.item}>
+                    <Image
+                    source={require('../../assets/images/slika-2.jpg')}
+                    style={styles.image}   
+                    />
+                </View>
+                <View style={styles.item}>
+                    <Image
+                    source={require('../../assets/images/slika-3.jpg')}
+                    style={styles.image}   
+                    />
+                </View>
+            </Swiper>
         </View>
-    )
-}
+    </View>
+  );
+};
 
-export default AboutScreen;
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: 'white',
+    },
+    sliderContainer: {
+        width: '90%',
+        height: 300,
+        justifyContent: 'center',
+        alignSelf: 'center',
+        merginTop: 50,
+        borderRadius: 10
+    },
+    image: {
+        width: '100%',
+        height: '100%',
+        borderRadius: 10
+    },
+    item: {
+        flex: 1,
+        justifyContent: 'center',
+    }
+
+
+})

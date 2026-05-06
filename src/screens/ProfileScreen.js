@@ -1,7 +1,7 @@
 import React from "react";
 import { View, Text } from "react-native";
 
-const ProfileScreen = ()=> {
+export const ProfileScreen = ()=> {
     return (
         <View>
             <Text>Profile Screen</Text>
@@ -9,4 +9,3 @@ const ProfileScreen = ()=> {
     )
 }
 
-export default ProfileScreen;

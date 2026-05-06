@@ -1,7 +1,7 @@
 import React from "react";
 import { View, Text } from "react-native";
 
-const SettingsScreen = ()=> {
+export const SettingsScreen = ()=> {
     return (
         <View>
             <Text>Settings Screen</Text>
@@ -9,4 +9,4 @@ const SettingsScreen = ()=> {
     )
 }
 
-export default SettingsScreen;
+ 
