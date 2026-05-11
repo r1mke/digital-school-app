@@ -1,6 +1,7 @@
 import React from "react";
 import { View, Text, StyleSheet, Image } from "react-native";
 import Swiper from 'react-native-swiper'
+import { Icon } from "../components/Icon";
 
 export  const AboutScreen = () => {
   return(
@@ -35,6 +36,12 @@ export  const AboutScreen = () => {
                 </View>
             </Swiper>
         </View>
+        <View style={styles.iconContainer}>
+            <Icon name="camera" size={30} color="white" iconText="Camera" />
+            <Icon name="car" size={30} color="white" iconText="Car"/>
+            <Icon name="home" size={30} color="white" iconText="Home"/>
+            <Icon name="laptop" size={30} color="white" iconText="Laptop"/>
+        </View>
     </View>
   );
 };
@@ -60,6 +67,13 @@ const styles = StyleSheet.create({
     item: {
         flex: 1,
         justifyContent: 'center',
+    },
+    iconContainer: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        marginTop: 20,
+        width: '90%',
+        alignSelf: 'center',
     }
 
 
