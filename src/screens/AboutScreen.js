@@ -1,11 +1,13 @@
 import React from "react";
-import { View, Text, StyleSheet, Image } from "react-native";
+import { View, Text, StyleSheet, Image, FlatList, ScrollView } from "react-native";
 import Swiper from 'react-native-swiper'
 import { Icon } from "../components/Icon";
+import { ProductCard } from "../components/ProductCard";
+import products from '../data/products.json'
 
 export  const AboutScreen = () => {
   return(
-    <View style={styles.container}>
+    <ScrollView style={styles.container}>
         <View style={styles.sliderContainer}>
             <Swiper
             showsButtons={true}
@@ -42,7 +44,24 @@ export  const AboutScreen = () => {
             <Icon name="home" size={30} color="white" iconText="Home"/>
             <Icon name="laptop" size={30} color="white" iconText="Laptop"/>
         </View>
-    </View>
+
+
+        <View style={styles.productContainer}>
+            <Text style={styles.title}>Our Products</Text>
+            <FlatList
+            data={products}
+            keyExtractor={(item) => item.id.toString()}
+            renderItem={({item}) => (
+                <ProductCard 
+                title={item.name}
+                description={item.description}
+                price={item.price}
+                />
+            )}
+            />
+        </View>
+
+    </ScrollView>
   );
 };
 
@@ -74,7 +93,14 @@ const styles = StyleSheet.create({
         marginTop: 20,
         width: '90%',
         alignSelf: 'center',
+    },
+    productContainer: {
+        marginTop: 100,
+    },
+    title: {
+        fontSize: 20,
+        fontWeight: 'bold',
+        color: 'black',
+        marginBottom:20,
     }
-
-
 })

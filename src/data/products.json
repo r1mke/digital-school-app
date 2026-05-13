@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Kurs HTML",
+    "price": 29.99,
+    "description": "Naučite HTML od početka do naprednog nivoa"
+  },
+  {
+    "id": 2,
+    "name": "Kurs CSS",
+    "price": 39.99,
+    "description": "Mastery CSS za moderne web dizajne"
+  },
+  {
+    "id": 3,
+    "name": "Kurs JavaScript",
+    "price": 49.99,
+    "description": "Kompletan JavaScript kurs za web razvoj"
+  },
+  {
+    "id": 4,
+    "name": "Kurs React",
+    "price": 59.99,
+    "description": "Naučite React i pravi se profesionalnih aplikacija"
+  },
+  {
+    "id": 5,
+    "name": "Kurs Node.js",
+    "price": 54.99,
+    "description": "Backend razvoj sa Node.js i Express"
+  }
+]
