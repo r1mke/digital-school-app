@@ -96,6 +96,9 @@ const styles = StyleSheet.create({
     },
     productContainer: {
         marginTop: 100,
+        borderColor: 'black',
+        borderWidth: 1,
+        alignItems: 'center',
     },
     title: {
         fontSize: 20,

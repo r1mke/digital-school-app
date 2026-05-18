@@ -22,7 +22,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#384053',
         borderRadius: 10,
         padding: 20,
-        width: '60%',
+        width: '100%',
         marginBottom: 20,
     },
     header: {

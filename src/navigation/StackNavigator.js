@@ -3,6 +3,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { AboutScreen } from "../screens/AboutScreen";
 import { ProfileScreen } from "../screens/ProfileScreen";
 import { SettingsScreen } from "../screens/SettingsScreen";
+import { ProductsScreen } from "../screens/ProductsScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -23,3 +24,10 @@ export const InformationStackNavigator = () => {
     )
 }
 
+export const ProductsStackNavigator = () => {
+    return (
+        <Stack.Navigator screenOptions={{headerShown: false}}>
+            <Stack.Screen name = "Products" component={ProductsScreen} />
+        </Stack.Navigator>
+    )
+}

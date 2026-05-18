@@ -1,0 +1,258 @@
+{
+  "mobilni_telefoni": [
+    {
+      "id": 1,
+      "naziv": "Apple iPhone 16 Pro Max",
+      "brend": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "slika": "https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/article/Apple-iPhone-16-Pro-hero-240909_inline.jpg.large.jpg",
+      "cijena_eur": 1329,
+      "specifikacije": {
+        "ekran": {
+          "velicina": "6.9 inča",
+          "tip": "Super Retina XDR OLED",
+          "rezolucija": "2868 x 1320 px",
+          "osvjezavanje": "1-120 Hz ProMotion"
+        },
+        "procesor": {
+          "chipset": "Apple A18 Pro",
+          "jezgre": "6-jezgreni",
+          "arhitektura": "3nm"
+        },
+        "memorija": {
+          "ram": "8 GB",
+          "pohrana_opcije": ["256 GB", "512 GB", "1 TB"]
+        },
+        "kamera": {
+          "zadnja": {
+            "glavna": "48 MP, f/1.78, OIS",
+            "ultrasirokouzna": "48 MP, f/2.2",
+            "telefoto": "12 MP, f/2.8, 5x optički zoom"
+          },
+          "prednja": "12 MP, f/1.9, autofokus"
+        },
+        "baterija": {
+          "kapacitet": "4685 mAh",
+          "punjenje_zicno": "30W",
+          "punjenje_bezicno": "25W MagSafe"
+        },
+        "os": "iOS 18",
+        "5g": true,
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "otisak_prsta": false,
+        "face_id": true,
+        "usb": "USB-C 3.2 Gen 2",
+        "dimenzije": "163.0 x 77.6 x 8.25 mm",
+        "tezina": "227 g",
+        "materijal": "Titan Grade 5 + staklo Ceramic Shield",
+        "vodootpornost": "IP68"
+      }
+    },
+    {
+      "id": 2,
+      "naziv": "Samsung Galaxy S25 Ultra",
+      "brend": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "slika": "https://www.dateks.lv/images/pic/2400/2400/253/1870.jpg",
+      "cijena_eur": 1399,
+      "specifikacije": {
+        "ekran": {
+          "velicina": "6.9 inča",
+          "tip": "Dynamic AMOLED 2X",
+          "rezolucija": "3088 x 1440 px (QHD+)",
+          "osvjezavanje": "1-120 Hz"
+        },
+        "procesor": {
+          "chipset": "Snapdragon 8 Elite",
+          "jezgre": "8-jezgreni",
+          "arhitektura": "3nm"
+        },
+        "memorija": {
+          "ram": "12 GB",
+          "pohrana_opcije": ["256 GB", "512 GB", "1 TB"]
+        },
+        "kamera": {
+          "zadnja": {
+            "glavna": "200 MP, f/1.7, OIS",
+            "ultrasirokouzna": "50 MP, f/1.9",
+            "telefoto_1": "10 MP, f/2.4, 3x optički zoom",
+            "telefoto_2": "50 MP, f/3.4, 5x optički zoom"
+          },
+          "prednja": "12 MP, f/2.2"
+        },
+        "baterija": {
+          "kapacitet": "5000 mAh",
+          "punjenje_zicno": "45W",
+          "punjenje_bezicno": "15W"
+        },
+        "os": "Android 15 / One UI 7",
+        "5g": true,
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "otisak_prsta": true,
+        "face_id": false,
+        "usb": "USB-C 3.2 Gen 2",
+        "s_pen": true,
+        "dimenzije": "162.8 x 77.6 x 8.2 mm",
+        "tezina": "218 g",
+        "materijal": "Titan Frame + Gorilla Glass Armor 2",
+        "vodootpornost": "IP68"
+      }
+    },
+    {
+      "id": 3,
+      "naziv": "Google Pixel 9 Pro",
+      "brend": "Google",
+      "model": "Pixel 9 Pro",
+      "slika": "https://pixelmax.ae/cdn/shop/files/pm_pixel_9pro_128gb_porcelain-03.jpg?v=1724229149&width=1445",
+      "cijena_eur": 1099,
+      "specifikacije": {
+        "ekran": {
+          "velicina": "6.3 inča",
+          "tip": "LTPO OLED",
+          "rezolucija": "2856 x 1280 px",
+          "osvjezavanje": "1-120 Hz"
+        },
+        "procesor": {
+          "chipset": "Google Tensor G4",
+          "jezgre": "9-jezgreni",
+          "arhitektura": "4nm"
+        },
+        "memorija": {
+          "ram": "16 GB",
+          "pohrana_opcije": ["128 GB", "256 GB", "512 GB", "1 TB"]
+        },
+        "kamera": {
+          "zadnja": {
+            "glavna": "50 MP, f/1.68, OIS",
+            "ultrasirokouzna": "48 MP, f/1.7",
+            "telefoto": "48 MP, f/2.8, 5x optički zoom"
+          },
+          "prednja": "42 MP, f/2.2, autofokus"
+        },
+        "baterija": {
+          "kapacitet": "4700 mAh",
+          "punjenje_zicno": "37W",
+          "punjenje_bezicno": "23W"
+        },
+        "os": "Android 15",
+        "5g": true,
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.3",
+        "nfc": true,
+        "otisak_prsta": true,
+        "face_id": false,
+        "usb": "USB-C 3.2 Gen 2",
+        "temperatura_senzor": true,
+        "dimenzije": "152.8 x 72.0 x 8.5 mm",
+        "tezina": "199 g",
+        "materijal": "Poliran aluminij + Gorilla Glass Victus 2",
+        "vodootpornost": "IP68"
+      }
+    },
+    {
+      "id": 4,
+      "naziv": "OnePlus 13",
+      "brend": "OnePlus",
+      "model": "OnePlus 13",
+      "slika": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKQwEI64a6Mkaz7rKV0Fq8kxYpIwFHwKd6sg&s",
+      "cijena_eur": 899,
+      "specifikacije": {
+        "ekran": {
+          "velicina": "6.82 inča",
+          "tip": "LTPO AMOLED",
+          "rezolucija": "3168 x 1440 px (QHD+)",
+          "osvjezavanje": "1-120 Hz"
+        },
+        "procesor": {
+          "chipset": "Snapdragon 8 Elite",
+          "jezgre": "8-jezgreni",
+          "arhitektura": "3nm"
+        },
+        "memorija": {
+          "ram_opcije": ["12 GB", "16 GB", "24 GB"],
+          "pohrana_opcije": ["256 GB", "512 GB"]
+        },
+        "kamera": {
+          "zadnja": {
+            "glavna": "50 MP, f/1.6, OIS (Hasselblad)",
+            "ultrasirokouzna": "50 MP, f/2.0",
+            "telefoto": "50 MP, f/2.6, 3x optički zoom"
+          },
+          "prednja": "32 MP, f/2.4"
+        },
+        "baterija": {
+          "kapacitet": "6000 mAh",
+          "punjenje_zicno": "100W SUPERVOOC",
+          "punjenje_bezicno": "50W AirVOOC"
+        },
+        "os": "Android 15 / OxygenOS 15",
+        "5g": true,
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "otisak_prsta": true,
+        "face_id": false,
+        "usb": "USB-C 3.2 Gen 2",
+        "alert_slider": true,
+        "dimenzije": "162.9 x 76.0 x 8.9 mm",
+        "tezina": "210 g",
+        "materijal": "Aluminij + Veganska koža / Staklena leđa",
+        "vodootpornost": "IP65"
+      }
+    },
+    {
+      "id": 5,
+      "naziv": "Xiaomi 15 Pro",
+      "brend": "Xiaomi",
+      "model": "15 Pro",
+      "slika": "https://cdn.kalvo.com/uploads/img/gallery/66559-xiaomi-15-pro-3.jpg",
+      "cijena_eur": 1099,
+      "specifikacije": {
+        "ekran": {
+          "velicina": "6.73 inča",
+          "tip": "LTPO AMOLED",
+          "rezolucija": "3200 x 1440 px (QHD+)",
+          "osvjezavanje": "1-120 Hz"
+        },
+        "procesor": {
+          "chipset": "Snapdragon 8 Elite",
+          "jezgre": "8-jezgreni",
+          "arhitektura": "3nm"
+        },
+        "memorija": {
+          "ram_opcije": ["12 GB", "16 GB"],
+          "pohrana_opcije": ["256 GB", "512 GB", "1 TB"]
+        },
+        "kamera": {
+          "zadnja": {
+            "glavna": "50 MP, f/1.4, OIS (Leica Summilux)",
+            "ultrasirokouzna": "50 MP, f/2.2",
+            "telefoto": "50 MP, f/2.5, 5x optički zoom"
+          },
+          "prednja": "32 MP, f/2.0"
+        },
+        "baterija": {
+          "kapacitet": "6100 mAh",
+          "punjenje_zicno": "90W HyperCharge",
+          "punjenje_bezicno": "50W"
+        },
+        "os": "Android 15 / HyperOS 2",
+        "5g": true,
+        "wifi": "Wi-Fi 7",
+        "bluetooth": "5.4",
+        "nfc": true,
+        "otisak_prsta": true,
+        "face_id": false,
+        "usb": "USB-C 3.2 Gen 2",
+        "dimenzije": "160.3 x 75.3 x 8.35 mm",
+        "tezina": "213 g",
+        "materijal": "Titan + Leica staklo",
+        "vodootpornost": "IP68"
+      }
+    }
+  ]
+}

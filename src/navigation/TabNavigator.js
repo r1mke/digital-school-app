@@ -1,7 +1,7 @@
 import React from "react";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
-import { ProfileStackNavigator, InformationStackNavigator } from "./StackNavigator";
+import { ProfileStackNavigator, InformationStackNavigator, ProductsStackNavigator } from "./StackNavigator";
 
 const Tab = createBottomTabNavigator();
 
@@ -31,6 +31,16 @@ export const TabNavigator = () => {
                 tabBarLabel: "Profile",
                 tabBarIcon: ({color}) => (
                     <MaterialCommunityIcons name="face-man-profile" size={25} color={color} />
+                )
+            }}
+            />
+            <Tab.Screen
+            name = "Products"
+            component = {ProductsStackNavigator}
+            options={{
+                tabBarLabel: "Products",
+                tabBarIcon: ({color}) => (
+                    <MaterialCommunityIcons name="shopping" size={25} color={color} />
                 )
             }}
             />
