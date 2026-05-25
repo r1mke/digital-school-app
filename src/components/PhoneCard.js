@@ -1,34 +1,38 @@
 import React from "react";
-import {View, Text, StyleSheet, Image} from "react-native";
+import {View, Text, StyleSheet, Image, TouchableOpacity} from "react-native";
+import { useNavigation } from "@react-navigation/native";
 
 export const PhoneCard = ({phone}) => {
+    const navigation = useNavigation();
     return (
-        <View style={styles.card}>
-            <Image
-            source={{uri: phone?.slika}}
-            style={styles.image}
-            />
-            <View style={styles.content}>
-                <Text style={styles.title}>{phone?.naziv}</Text>
-                <Text style={styles.brand}>{phone?.brend}</Text>
+        <TouchableOpacity onPress={ ()=> navigation.navigate('SingleProductScreen', {phone} ) }>
+            <View style={styles.card}>
+                <Image
+                source={{uri: phone?.slika}}
+                style={styles.image}
+                />
+                <View style={styles.content}>
+                    <Text style={styles.title}>{phone?.naziv}</Text>
+                    <Text style={styles.brand}>{phone?.brend}</Text>
 
-                <View style={styles.specificationRow}>
-                    <Text style={styles.specLabel}>Ekan:</Text>
-                    <Text style={styles.specValue}>{phone?.specifikacije?.ekran?.velicina}</Text>
+                    <View style={styles.specificationRow}>
+                        <Text style={styles.specLabel}>Ekan:</Text>
+                        <Text style={styles.specValue}>{phone?.specifikacije?.ekran?.velicina}</Text>
+                    </View>
+
+                    <View style={styles.specificationRow}>
+                        <Text style={styles.specLabel}>Procesor</Text>
+                        <Text style={styles.specValue}>{phone?.specifikacije?.procesor?.chipset}</Text>
+                    </View>
+
+                    <View style={styles.specificationRow}>
+                        <Text style={styles.specLabel}>Ram</Text>
+                        <Text style={styles.specValue}>{phone?.specifikacije?.memorija?.ram}</Text>
+                    </View>
+
                 </View>
-
-                <View style={styles.specificationRow}>
-                     <Text style={styles.specLabel}>Procesor</Text>
-                    <Text style={styles.specValue}>{phone?.specifikacije?.procesor?.chipset}</Text>
-                </View>
-
-                <View style={styles.specificationRow}>
-                     <Text style={styles.specLabel}>Ram</Text>
-                    <Text style={styles.specValue}>{phone?.specifikacije?.memorija?.ram}</Text>
-                </View>
-
             </View>
-        </View>
+        </TouchableOpacity>
     )
 }
 
