@@ -1,13 +1,14 @@
 import React from "react";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
-import { ProfileStackNavigator, InformationStackNavigator, ProductsStackNavigator } from "./StackNavigator";
+import { ProfileStackNavigator, InformationStackNavigator, ProductsStackNavigator, FlappyBirdStackNavigator } from "./StackNavigator";
 
 const Tab = createBottomTabNavigator();
 
 export const TabNavigator = () => {
     return (
         <Tab.Navigator
+        initialRouteName="FlappyBird"
         screenOptions={{
             headerShown: false,
             tabBarActiveTintColor: "blue",
@@ -41,6 +42,16 @@ export const TabNavigator = () => {
                 tabBarLabel: "Products",
                 tabBarIcon: ({color}) => (
                     <MaterialCommunityIcons name="shopping" size={25} color={color} />
+                )
+            }}
+            />
+            <Tab.Screen
+            name = "FlappyBird"
+            component = {FlappyBirdStackNavigator}
+            options={{
+                tabBarLabel: "FlappyBird",
+                tabBarIcon: ({color}) => (
+                    <MaterialCommunityIcons name="bird" size={25} color={color} />
                 )
             }}
             />

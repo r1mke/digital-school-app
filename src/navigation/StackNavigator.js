@@ -5,6 +5,7 @@ import { ProfileScreen } from "../screens/ProfileScreen";
 import { SettingsScreen } from "../screens/SettingsScreen";
 import { ProductsScreen } from "../screens/ProductsScreen";
 import { SingleProductScreen } from "../screens/SingleProductScreen";
+import { FlappyBirdScreen } from "../screens/FlappyBirdScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -33,3 +34,14 @@ export const ProductsStackNavigator = () => {
         </Stack.Navigator>
     )
 }
+
+
+export const FlappyBirdStackNavigator = () => {
+    return (
+        <Stack.Navigator screenOptions={{headerShown: false}}>
+            <Stack.Screen name = "FlappyBird" component={FlappyBirdScreen} />
+        </Stack.Navigator>
+    )
+}
+
+
