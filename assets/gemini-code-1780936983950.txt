@@ -1,0 +1,24 @@
+===================================================  <-- Vrh ekrana
+|                                                 |
+|               [ GORNJA CIJEV ]                  |  
+|               [              ]                  |  height: 500
+|               [              ]                  |  
+|               [--------------]                  |  <-- POČETAK GORNJE CIJEVI
+|                                                 |      bottom: randomBottom + obstacleHeight + gap
+|                    ^                            |
+|                    |                            |
+|                  gap (200)                      |  <-- Prostor kuda ptica leti
+|                    |                            |
+|                    v                            |
+|               [--------------]                  |  <-- VRH DONJE CIJEVI
+|               [              ]                  |      (randomBottom + obstacleHeight)
+|               [ DONJA CIJEV  ]                  |  
+|               [              ]                  |  height: obstacleHeight (300)
+|               [              ]                  |
+|               [--------------]                  |  <-- POČETAK DONJE CIJEVI
+|                    ^                            |      bottom: randomBottom (npr. -50)
+|  randomBottom      |                            |
+|____________________v____________________________|  <-- Dno ekrana (bottom: 0)
+
+<---------------- obstaclesLeft ----------------> 
+(Udaljenost obje cijevi od lijeve ivice ekrana)
