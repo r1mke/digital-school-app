@@ -4,7 +4,7 @@ import { View, Text, Image} from 'react-native';
 
 export default function Obstacle({ obstacleWidth, obstacleHeight, gap, obstacleLeft, obstacleNegHeight }) {
     return(
-        <View>
+        <>
             <Image style={{
                 position: 'absolute',
                 zIndex: 0,
@@ -28,6 +28,6 @@ export default function Obstacle({ obstacleWidth, obstacleHeight, gap, obstacleL
                 resizeMode="cover"
                 
             />
-        </View>
+        </>
     )
 }
